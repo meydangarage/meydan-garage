@@ -802,13 +802,13 @@ const heelColors: ColorOption[] = [
 
 
 
-const BASE_PRICE = 2000;
+const BASE_PRICE = 2500;
 
 const LOGO_UNIT_PRICE = 150;
 
-const HEEL_PRICE = 300;
+const HEEL_PRICE = 500;
 
-const TRUNK_MAT_PRICE = 1250;
+const TRUNK_MAT_PRICE = 1500;
 
 
 
@@ -3371,3 +3371,14 @@ export default function VehicleSelector() {
   );
 
 }
+
+
+
+
+
+
+
+
+
+
+3
