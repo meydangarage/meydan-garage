@@ -779,16 +779,20 @@ export default function Home() {
           </div>
 
           {/* =========================
-              NEXOMI
+              FERZAN MAHSANLAR
           ========================= */}
           <div className="flex flex-col items-end">
             <p className="text-[10px] italic tracking-[0.15em] text-white/50">
               Designed &amp; developed by
             </p>
 
+            <p className="mt-2 text-xs font-medium tracking-[0.15em] text-white/80">
+              Ferzan Mahsanlar
+            </p>
+
             <img
-              src="/nexomi-logo.png"
-              alt="NEXOMI"
+              src="/logofm.png"
+              alt="Ferzan Mahsanlar"
               className="mt-3 h-14 w-auto max-w-[180px] object-contain opacity-90"
             />
           </div>
@@ -899,4 +903,3 @@ function ProductCard({
     </div>
   );
 }
-
